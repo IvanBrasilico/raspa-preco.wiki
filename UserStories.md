@@ -6,7 +6,7 @@ Como um pesquisador, preciso cadastrar e atualizar sites que serão fontes de pe
 
 Adicionado um site, checar se é possível montar uma URL válida alimentando seus parâmetros.
 
-### Teste funcional:
+### Teste de integração:
 
 Acessar a URL gerada e checar se é HTML válido, código 200
 
@@ -26,15 +26,22 @@ Em um procedimento, cadastrar descrição,
 
 Como pesquisador, escolho um procedimento e inicio pesquisa. O resultado da pesquisa será:
 
-1. Uma tabela(fonte) por site pesquisado e produto, com 12 produtos encontrados que estejam mais próximos à média de preços deste site para os parâmetros. A tabela deve conter a foto do produto, descrição curta, descrição longa e preço.
+1. Uma tabela(fonte) por site pesquisado e produto, com 12 produtos encontrados que estejam mais próximos à média de preços deste site para os parâmetros. A tabela deve conter a foto do produto, descrição curta, descrição longa, preço e URL do produto.
 
-2. Uma tabela resumo, com o produto original pesquisado
+2. Uma tabela resumo, com a descrição do produto original pesquisado na primeira coluna, seu preço na segunda, o preço por site nas colunas, a média dos sites e a razão entre um e outro, percentualmente. Os sites poderão ser agrupados por categorias: Atacado e Varejo e País.
 
 ### Teste unitário:
 Salvar(mock) uma página local com resultado conhecido, rodar procedimento fixo e comparar com resultado conhecido.
 
 # 5 Refinar pesquisa
 
-Como pesquisador, poderei excluir da pesquisa (4
+Como pesquisador, poderei excluir da pesquisa (4) resultados que não correspondam ao produto pesquisado. Poderei também excluir produtos completamente, para incluir em nova pesquisa refinada após melhorar os parâmetros de pesquisa
+
+### Teste unitário/funcional/integração
+a definir
+
+Obs:Implementar via WebTest e FlaskTest
 
 # 6 Gerar dossiê
+
+Ao final das pesquisas, como pesquisador, preciso que o sistema gere um PDF com as tabelas 2, e 1, por ordem de produto definida por um número do produto. Além disso, posso
