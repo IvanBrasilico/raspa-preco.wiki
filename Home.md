@@ -1,3 +1,3 @@
 Raspa-Preco Wiki
 
-[Histórias de Usuário](UserStories)
+[Histórias de Usuário](Histórias de Usuário)
