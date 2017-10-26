@@ -20,7 +20,11 @@ a definir
 
 # 3 Cadastrar produto declarado
 
-Em um procedimento, cadastrar descrição,  
+Como pesquisador, em um procedimento, cadastrar uma lista de produtos com descrição e número. Deve ser possível vincular cada produto a uma categoria, por site.
+
+### Teste unitário:
+
+a definir
 
 # 4 Realizar pesquisa
 
@@ -44,4 +48,8 @@ Obs:Implementar via WebTest e FlaskTest
 
 # 6 Gerar dossiê
 
-Ao final das pesquisas, como pesquisador, preciso que o sistema gere um PDF com as tabelas 2, e 1, por ordem de produto definida por um número do produto. Além disso, posso
+Ao final das pesquisas, como pesquisador, preciso que o sistema gere um PDF com as tabelas 2, e 1, por ordem de produto definida por um número do produto. Além disso, posso selecionar um ou mais produtos das tabelas 1 para terem sua página WEB impressa no final do dossiê.
+
+# 7 Pesquisar base histórica
+
+Como pesquisador, preciso ter opção de acessar a base histórica e reaproveitar dossiês montados, por produto.
