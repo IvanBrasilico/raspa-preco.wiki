@@ -4,11 +4,11 @@ Como um pesquisador, preciso cadastrar e atualizar sites que serão fontes de pe
 
 ### Teste unitário:
 
-Adicionado um site, checar se é possível montar uma URL válida alimentando seus parâmetros.
+Adicionado um site, checar se é possível montar uma URL válida alimentando seus parâmetros. --> Esta responsabilidade será assumida pela classe Scraper, que recebe uma lista de Sites e de Produtos
 
 ### Teste de integração:
 
-Acessar a URL gerada e checar se é HTML válido, código 200
+Acessar a URL gerada e checar se é HTML válido, código 200 --> Idem, feito na classe Scraper e seus testes - classe requests cuida dessa parte.
 
 # 2 Gerenciar procedimentos
 
