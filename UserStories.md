@@ -4,11 +4,15 @@ Como um pesquisador, preciso cadastrar e atualizar sites que serão fontes de pe
 
 ### Teste unitário:
 
-Adicionado um site, checar se é possível montar uma URL válida alimentando seus parâmetros. --> Esta responsabilidade será assumida pela classe Scraper, que recebe uma lista de Sites e de Produtos
+Adicionado um site, checar se é possível montar uma URL válida alimentando seus parâmetros. --> Esta responsabilidade será assumida pela classe Scraper, que recebe uma lista de Sites e de Produtos.
+
+site_scraper_test.py
 
 ### Teste de integração:
 
-Acessar a URL gerada e checar se é HTML válido, código 200 --> Idem, feito na classe Scraper e seus testes - classe requests cuida dessa parte.
+Acessar a URL gerada e checar se retorna HTML válido, código 200, e se consegue trazer os campos necessários para a entidade ProdutoPesquisado --> Idem, feito na classe Scraper e seus testes - classe requests cuida dessa parte.
+
+site_scraper_hot_t.py
 
 # 2 Gerenciar procedimentos
 
@@ -53,3 +57,12 @@ Ao final das pesquisas, como pesquisador, preciso que o sistema gere um PDF com 
 # 7 Pesquisar base histórica
 
 Como pesquisador, preciso ter opção de acessar a base histórica e reaproveitar dossiês montados, por produto.
+
+
+
+## Testes de modelo e API 
+
+models_test.py -> Deve testar as operações básicas previstas pelo modelo de dados em um banco na memória, acessando diretamente as classes persistentes. Necessário atualizar sempre que modelo for atualizado.
+
+
+rest_test.py -> Deve testar as operações básicas previstas pelo modelo de dados e pela interface web em um banco na memória, acessando a API (Usar método flask app.test_client()). Necessário atualizar sempre que modelo for atualizado.
